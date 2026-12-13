@@ -49,6 +49,7 @@ activate :syntax
 activate :commonmarker
 set :markdown,
   fenced_code_blocks: true, smartypants: true, strikethrough: true, tables: true, footnotes: true,
+  escaped_char_spans: true,
   plugins: {
     syntax_highlighter: { theme: "github-light", path: File.expand_path("lib/syntax_themes", __dir__) },
   }
