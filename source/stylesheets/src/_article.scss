@@ -39,14 +39,17 @@
   // The inline style uses `box-sizing: content-box` with a 1px border, so subtract the borders.
   iframe[src^="https://slide.rabbit-shocker.org/"] {
     max-width: calc(100% - 2px);
+  }
 
-    // The viewer consists of a 16:9 slide and a 44px toolbar (640x360 + 44 = 404),
-    // so scale only the slide part to keep the toolbar visible.
-    // Avoid bare min() here: minify_css uses libsass, which evaluates it and fails on cqw.
-    &[width="640"][height="404"] {
-      width: calc(100cqw - 2px);
-      max-width: 640px;
-      height: calc(min(640px, 100cqw - 2px) * 9 / 16 + 44px);
+  // The viewer does not scale: it is 640px wide, or 320px wide with half-size images
+  // when the iframe is narrower than 640px, plus a 43px toolbar either way.
+  // A 640x404 embed (16:9, as Rabbit's embed code sizes it) therefore has to switch
+  // to 320x224 as a whole;
+  // any size in between only leaves blank space around the viewer.
+  @container (max-width: 641px) {
+    iframe[src^="https://slide.rabbit-shocker.org/"][width="640"][height="404"] {
+      width: 320px;
+      height: 224px;
     }
   }
 
