@@ -3,7 +3,7 @@ on:
     branches:
       - 'master'
 jobs:
-  s3_sync:
+  deploy:
     # Avoid concurrent rsync / s3 sync --delete runs to the same destinations.
     # A running deploy is not cancelled; the newest pending run waits for it.
     concurrency:
