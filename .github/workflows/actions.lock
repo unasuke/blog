@@ -13,6 +13,9 @@ workflows:
         - 'actions/setup-node@v7.2.0'
         - 'aws-actions/configure-aws-credentials@v6.3.3'
         - 'ruby/setup-ruby@v1.349.0'
+    '.github/workflows/verify-lockfile.yaml':
+        - 'actions/checkout@v7.0.1'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -29,6 +32,11 @@ dependencies:
         commit: 'sha1-789683517d297d8e6dae7a179e3ab5483a61a739'
         owner_id: 57468012
         repo_id: 220391287
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'ruby/setup-ruby@v1.349.0':
         ref: 'v1.349.0'
         commit: 'sha1-d04e0ade5751d863a3a446549819cebffb0a6973'
