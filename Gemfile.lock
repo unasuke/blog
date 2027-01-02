@@ -28,7 +28,7 @@ GEM
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
     contracts (0.17.3)
-    csv (3.3.8)
+    csv (3.4.0)
     dotenv (3.2.0)
     drb (2.3.0)
     em-websocket (0.5.3)
@@ -134,7 +134,7 @@ GEM
       padrino-support (= 0.16.2)
       tilt (>= 2.1, < 3)
     padrino-support (0.16.2)
-    parallel (2.3.0)
+    parallel (2.3.1)
     parslet (2.0.0)
     prism (2.3.0)
     public_suffix (7.1.0)
@@ -229,7 +229,7 @@ CHECKSUMS
   concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
   contracts (0.17.3) sha256=e72e626413ea47099becb7b5683beb1c2ea902c69f5bad55c9258fe2b48314d7
-  csv (3.3.8) sha256=1cac2923c8aace44c53f43953ab4ba38f347f4edccccec31c1e6036c09bf8a07
+  csv (3.4.0) sha256=b5f6653536dc787c8c8b9fe10ca6b8b9d2a8382ff93ee147662b3a085c7a21b2
   dotenv (3.2.0) sha256=e375b83121ea7ca4ce20f214740076129ab8514cd81378161f11c03853fe619d
   drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
   em-websocket (0.5.3) sha256=f56a92bde4e6cb879256d58ee31f124181f68f8887bd14d53d5d9a292758c6a8
@@ -268,7 +268,7 @@ CHECKSUMS
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   padrino-helpers (0.16.2) sha256=d62ca6207cb8a4b0d4c6bc6ab14e6878ca397644d51d783ad0a0159feea3744d
   padrino-support (0.16.2) sha256=256d4208583a3dc3d0eab269c908f52aba6edb11dd5fb906f556c9e34db35737
-  parallel (2.3.0) sha256=f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f
+  parallel (2.3.1) sha256=3cec4d2f5dadff562e50599f1f36cab8742e14c346bfc6404fbf645369532bca
   parslet (2.0.0) sha256=d45130695d39b43d7e6a91f4d2ec66b388a8d822bae38de9b4de9a5fbde1f606
   prism (2.3.0) sha256=1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3
   public_suffix (7.1.0) sha256=065ce917c650e71ed3b79f29f950cc64bcec8bf360baf664e0d850a8f3d79db9
